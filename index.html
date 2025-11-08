@@ -1,0 +1,142 @@
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <div class="container">
+            <div class="navbar">
+                <h2>Dilfuza</h2>
+
+                <!-- Hamburger icon -->
+                <div class="menu-toggle" id="menu-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+
+                <ul id="menu">
+                    <li><a href="#about">About me</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#content">Contact me</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home">
+        <div class="cantainer">
+            <div class="home">
+                <div class="home_data">
+                    <h2>Hi, I am</h2>
+                    <h1>Sobirova Dilfuza</h1>
+                    <p>Frontend Developer</p>
+                    <button class="btn">Download CV</button>
+                </div>
+                <div class="home_img"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h3 class="section_title">About</h3>
+        <p> Hi! I’m Dilfuza — a student <br> passionate about web development. <br>
+            I have a good knowledge of HTML and CSS, <br> and I’m currently learning JavaScript and Python.
+            My goal is to master <br> cybersecurity in a legal and ethical way and become a professional <br> ethical
+            hacker in the future.</p>
+        <div class="about container">
+            <div class="about_card">
+                <img src="img/Group 14.png" alt=""><br>
+                <p> <i class="fa-brands fa-instagram"></i>Instagramm</p>
+                <address>@ 13sbrvna._</address>
+            </div>
+            <div class="about_card">
+                <img src="img/Group 14.png" alt=""><br>
+                <p><i class="fa-brands fa-github"></i>GitHub</p>
+                <address>Dilfuza0320</address>
+            </div>
+            <div class="about_card">
+                <img src="img/Group 14.png" alt=""><br>
+                <p><i class="fa-brands fa-telegram"></i>Telegram</p>
+                <address>@ sabirovna.03</address>
+            </div>
+            <div class="about_card">
+                <img src="img/Group 14.png" alt=""><br>
+                <p> <i class="fa-solid fa-phone"></i> Phone </span>
+                <address>94 853 68 86</address>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+    <section id="skills">
+        <div>
+            <div class="my_skills">
+                <h3 class="section_title">My Skills</h3>
+            </div>
+            <div class="skills container">
+                <div>
+                    <p>70%</p>
+                    <h4>HTML</h4>
+                </div>
+                <div>
+                    <p>50%</p>
+                    <h4>CSS</h4>
+                </div>
+                <div>
+                    <p>0%</p>
+                    <h4>JAVASCRIPT</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="content">
+        <h3 class="section_title">Contact</h3>
+        <div class="contact container">
+            <form action="">
+                <div class="Group_10">
+                    <input type="text" placeholder="Name">
+                    <input type="text" placeholder="Last name">
+                    <input type="text" placeholder="Email">
+                    <input type="text" placeholder="Phone number">
+                    <textarea name="" id="" placeholder="Message"></textarea>
+                </div>
+                <button type="submit">Submit now</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <h6 class="xat">@ Sabirovna 2025</h6>
+        <div class="social">
+            <a href="https://t.me/"><i class="fa-brands fa-telegram"></i></a>
+            <a href="https://instagram.com" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://GitHub.com" target="_blank"> <i class="fa-brands fa-github"></i></a>
+        </div>
+    </footer>
+
+
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const menu = document.getElementById('menu');
+
+        menuToggle.addEventListener('click', () => {
+            menu.classList.toggle('active');
+            menuToggle.classList.toggle('open');
+        });
+    </script>
+</body>
+
+</html>

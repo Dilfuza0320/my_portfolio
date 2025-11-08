@@ -1,0 +1,367 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-shadow: none;
+  font-family: "Ink Free", sans-serif;
+}
+
+li {
+  list-style: none;
+  display: inline-block;
+  margin: 12px;
+}
+html{
+  scroll-behavior: smooth;
+}
+.container {
+  width: 80%;
+  margin: 0 auto;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+body {
+  background-color: black;
+}
+
+h2 {
+  color: white;
+  font-family: "Ink Free";
+  padding: 0px 10px;
+}
+
+.home_data {
+  color: white;
+  padding: 20px 0px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 0px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 24px;
+  color: white;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .navbar ul {
+    display: none;
+    flex-direction: column;
+    background-color: #111;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 200px;
+    border-left: 2px solid #27AE60;
+    padding: 10px 0;
+  }
+
+  .navbar ul.active {
+    display: flex;
+  }
+
+  .navbar ul li {
+    margin: 10px 0;
+    text-align: center;
+  }
+
+  .navbar ul li a {
+    display: block;
+    padding: 10px;
+    color: white;
+  }
+
+  .navbar ul li a:hover {
+    background-color: #27AE60;
+    color: black;
+  }
+
+  /* Hamburger icon rotate animation */
+  .menu-toggle.open i {
+    transform: rotate(90deg);
+    transition: 0.3s ease;
+  }
+}
+
+
+/* about */
+#about {
+  color: white;
+  text-align: center;
+}
+
+#home {
+  text-align: center;
+  height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.home_data h1 {
+  font-size: 60px;
+}
+
+.home_data p {
+  color: grey;
+  padding: 10px 0px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  border: none;
+  padding: 6px 14px;
+  border-radius: 3px;
+  background-color: #27ae60;
+  color: white;
+  cursor: pointer;
+}
+
+.btn2 {
+  border: 1px solid white;
+  background-color: black;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.section_title {
+  padding: 10px 0px;
+  text-align: center;
+  color: white;
+}
+
+/* about */
+#about {
+  margin: 30px 0px;
+}
+
+.about {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding-top: 30px;
+}
+
+.about_card {
+  text-align: center;
+  padding: 20px 0px;
+}
+
+.about_card p {
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.about_card img {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 7px;
+}
+
+.about_card a {
+  font-size: 10px;
+}
+
+/* skills */
+#skills {
+  background-color: #333333;
+  margin: 30px 0px;
+  padding: 20px;
+}
+
+.skills {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  text-align: center;
+  padding: 50px 20px;
+  gap: 20px;
+}
+
+.skills p {
+  font-size: 72px;
+  color: #4f4f4f;
+  background-color: #333333;
+}
+
+.skills h4 {
+  color: #27ae60;
+  font-size: 24px;
+  background-color: #333333;
+}
+
+/* contact form */
+.Group_10 {
+  width: 900px;
+  max-width: 100%;
+  margin: 0 auto;
+  color: rgb(255, 248, 248);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.Group_10 input {
+  background-color: inherit;
+  height: 30px;
+  padding: 5px 0px;
+  border: none;
+  border-bottom: 1px solid gray;
+  outline: none;
+  font-size: 18px;
+  color: white;
+}
+
+.Group_10 textarea {
+  grid-column: span 2;
+  background-color: inherit;
+  height: 100px;
+  padding: 8px;
+  border: 1px solid gray;
+  outline: none;
+  font-size: 18px;
+  color: white;
+}
+
+.contact {
+  text-align: center;
+}
+
+.contact button {
+  border: none;
+  width: 143px;
+  height: 42px;
+  background-color: #27ae60;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+/* footer */
+footer {
+  padding: 50px 0px;
+}
+
+.xat {
+  font-size: 16px;
+  text-align: center;
+}
+
+.social {
+  font-size: 10px;
+  text-align: center;
+  padding: 10px;
+}
+
+h6 {
+  color: gray;
+}
+
+address {
+  font-size: 10px;
+}
+
+/* ------------------------------------------
+   📱 RESPONSIVE MEDIA QUERIES
+------------------------------------------ */
+
+/* Tablets (≤ 1024px) */
+@media (max-width: 1024px) {
+  .home_data h1 {
+    font-size: 48px;
+  }
+
+  .skills p {
+    font-size: 56px;
+  }
+
+  .Group_10 {
+    width: 90%;
+  }
+}
+
+/* Mobiles (≤ 768px) */
+@media (max-width: 768px) {
+  .navbar {
+    align-items: center;
+  }
+
+  li {
+    display: block;
+    margin: 10px 0;
+  }
+
+  #home {
+    height: auto;
+    padding: 60px 0;
+  }
+
+  .home_data h1 {
+    font-size: 40px;
+  }
+
+  .skills {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .about {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .Group_10 {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .Group_10 textarea {
+    grid-column: span 1;
+  }
+}
+
+/* Small Phones (≤ 480px) */
+@media (max-width: 480px) {
+  .home_data h1 {
+    font-size: 32px;
+  }
+
+  .home_data p {
+    font-size: 14px;
+  }
+
+  .btn,
+  .btn2 {
+    padding: 5px 10px;
+    font-size: 12px;
+  }
+
+  .skills p {
+    font-size: 40px;
+  }
+
+  .skills h4 {
+    font-size: 18px;
+  }
+
+  .Group_10 input,
+  .Group_10 textarea {
+    font-size: 14px;
+  }
+}
